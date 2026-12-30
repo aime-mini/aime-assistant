@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="You give tasks to Aime Assistant on your computer; safety rules decide which steps are done and which need your approval; the AI you have chosen proposes the steps">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker></defs>
+<rect width="960" height="430" rx="16" fill="#f2f5f4"/>
+<rect x="250" y="24" width="686" height="270" rx="16" fill="#fff" stroke="#c9d6d3"/>
+<text x="272" y="54" font-size="15" font-weight="600" fill="#5b6b68">Your computer</text>
+<rect x="24" y="100" width="176" height="76" rx="12" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="112.0" y="134.0" text-anchor="middle" font-size="17" font-weight="600" fill="#12211f">You</text>
+<text x="112.0" y="156.0" text-anchor="middle" font-size="14" fill="#12211f">Telegram or the app</text>
+<rect x="276" y="100" width="176" height="76" rx="12" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/>
+<text x="364.0" y="144.0" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">Aime Assistant</text>
+<rect x="532" y="100" width="148" height="76" rx="12" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="606.0" y="144.0" text-anchor="middle" font-size="17" font-weight="600" fill="#12211f">Safety rules</text>
+<rect x="752" y="72" width="164" height="66" rx="12" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="834.0" y="101.0" text-anchor="middle" font-size="17" font-weight="600" fill="#12211f">Your apps</text>
+<text x="834.0" y="123.0" text-anchor="middle" font-size="14" fill="#12211f">browser, files</text>
+<rect x="752" y="204" width="164" height="66" rx="12" fill="#fdf0da" stroke="#b45309" stroke-width="1.5"/>
+<text x="834.0" y="243.0" text-anchor="middle" font-size="17" font-weight="600" fill="#7a4300">Asks you first</text>
+<rect x="276" y="340" width="176" height="66" rx="12" fill="#fff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="364.0" y="379.0" text-anchor="middle" font-size="17" font-weight="600" fill="#12211f">The AI you chose</text>
+<path d="M200 138H276" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M452 138H532" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#a)"/>
+<text x="492" y="126" text-anchor="middle" font-size="14" fill="#5b6b68">step</text>
+<path d="M680 120H716V105H752" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M680 156H716V237H752" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M364 176V340" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M834 138V172H700V200H420V176" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#a)"/>
+<text x="560" y="192" text-anchor="middle" font-size="14" fill="#5b6b68">checks the result</text>
+<text x="740" y="262" text-anchor="end" font-size="14" fill="#5b6b68">sends, pays, deletes</text>
+<text x="742" y="92" text-anchor="end" font-size="14" fill="#5b6b68">everyday</text>
+</svg>

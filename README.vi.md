@@ -7,7 +7,7 @@
 **Trợ lý riêng, làm việc thay bạn ngay trên máy tính của bạn.**<br>
 Nhắn từ điện thoại hay ngay tại bàn, như nhắn cho một người.
 
-[![Bản mới nhất](https://img.shields.io/github/v/release/aime-mini/aime-assistant?label=b%E1%BA%A3n&color=0f766e)](https://github.com/aime-mini/aime-assistant/releases/latest)
+![Bản đầu](https://img.shields.io/badge/t%C3%ACnh%20tr%E1%BA%A1ng-b%E1%BA%A3n%20%C4%91%E1%BA%A7u-b45309)
 ![Windows 10 và 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0f766e)
 ![Tiếng Anh và tiếng Việt](https://img.shields.io/badge/ng%C3%B4n%20ng%E1%BB%AF-English%20%7C%20Ti%E1%BA%BFng%20Vi%E1%BB%87t-0f766e)
 [![Hướng dẫn](https://img.shields.io/badge/h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn-wiki-0b3f3b)](https://github.com/aime-mini/aime-assistant/wiki)
@@ -35,7 +35,7 @@ Aime Assistant tự mở app, bấm, gõ, điền trang web và làm việc vớ
 
 ## Tính năng
 
-| | |
+| Tính năng | Nghĩa là |
 |---|---|
 | **Làm việc trong app của bạn** | Thao tác cửa sổ, trang web và file như một người |
 | **Hỏi trước chuyện quan trọng** | Gửi đi, trả tiền, xóa và những gì khó quay lại đều cần bạn duyệt; có ba mức để chọn |
@@ -59,23 +59,13 @@ Aime Assistant tự mở app, bấm, gõ, điền trang web và làm việc vớ
 
 ## Cách hoạt động
 
-```mermaid
-flowchart LR
-    You["Bạn<br/>Telegram hoặc app"] <--> A
-    subgraph PC["Máy tính của bạn"]
-        A["Aime Assistant"] --> R{"Luật an toàn"}
-        R -->|bước thường ngày| W["App, trình duyệt, file"]
-        R -->|gửi, trả tiền, xóa| Q["Hỏi bạn trước"]
-        W -->|kiểm lại kết quả| A
-    end
-    A <--> AI["Nguồn AI bạn chọn"]
-```
+<p align="center"><img src="images/how-it-works-vi.svg" width="820" alt="Cách hoạt động: luật an toàn quyết định bước nào được làm, bước nào phải hỏi bạn"></p>
 
 AI đề xuất từng bước. Luật có sẵn trong app, không phải AI, quyết định bước đó được làm hay phải hỏi bạn. Làm xong mỗi bước, trợ lý nhìn lại kết quả rồi mới làm tiếp.
 
 ## Yêu cầu
 
-| | |
+| Mục | Chi tiết |
 |---|---|
 | Hệ điều hành | Windows 10 hoặc 11, 64 bit |
 | Tài khoản | Telegram. App chỉ bạn cách tạo bot riêng |
@@ -118,7 +108,7 @@ Hãy nói kết quả bạn muốn, không cần nói cách làm. Có thêm ví 
 
 Đây là bản đầu. Hãy bắt đầu với mức **Hỏi kỹ** hoặc **Cân bằng**, và với những việc lỡ sai cũng không sao.
 
-| Hệ điều hành | |
+| Hệ điều hành | Tình trạng |
 |---|---|
 | Windows 10 và 11 | Bản đầu |
 | Linux, macOS | Chưa phát hành |

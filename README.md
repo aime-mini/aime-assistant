@@ -7,7 +7,7 @@
 **A personal assistant that does the work on your own computer.**<br>
 Write to it from your phone or at your desk, as you would to a person.
 
-[![Latest version](https://img.shields.io/github/v/release/aime-mini/aime-assistant?label=version&color=0f766e)](https://github.com/aime-mini/aime-assistant/releases/latest)
+![Early version](https://img.shields.io/badge/status-early%20version-b45309)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0f766e)
 ![English and Vietnamese](https://img.shields.io/badge/languages-English%20%7C%20Ti%E1%BA%BFng%20Vi%E1%BB%87t-0f766e)
 [![Guide](https://img.shields.io/badge/guide-wiki-0b3f3b)](https://github.com/aime-mini/aime-assistant/wiki)
@@ -35,7 +35,7 @@ Aime Assistant opens apps, clicks, types, fills in web pages and works with your
 
 ## Features
 
-| | |
+| Feature | What it means for you |
 |---|---|
 | **Works in your apps** | Operates windows, web pages and files the way a person does |
 | **Asks before it matters** | Sending, paying, deleting and anything hard to undo needs your approval, with three levels to choose from |
@@ -59,23 +59,13 @@ Aime Assistant opens apps, clicks, types, fills in web pages and works with your
 
 ## How it works
 
-```mermaid
-flowchart LR
-    You["You<br/>Telegram or the app"] <--> A
-    subgraph PC["Your computer"]
-        A["Aime Assistant"] --> R{"Safety rules"}
-        R -->|everyday steps| W["Apps, browser, files"]
-        R -->|sends, pays, deletes| Q["Asks you first"]
-        W -->|checks the result| A
-    end
-    A <--> AI["The AI you have chosen"]
-```
+<p align="center"><img src="images/how-it-works-en.svg" width="820" alt="How it works: safety rules decide which steps are done and which need your approval"></p>
 
 The AI proposes each step. Rules built into the app, not the AI, decide whether it may be done or whether you are asked. After a step, the assistant looks at the result before it goes on.
 
 ## Requirements
 
-| | |
+| What | Details |
 |---|---|
 | System | Windows 10 or 11, 64 bit |
 | Account | Telegram. The app shows you how to make your own bot |
@@ -118,7 +108,7 @@ Say what result you want rather than how to get there. More examples are in the 
 
 This is an early version. Start with the level **Careful** or **Balanced**, and with tasks that do no harm when something goes wrong.
 
-| System | |
+| System | Status |
 |---|---|
 | Windows 10 and 11 | Early version |
 | Linux, macOS | Not offered yet |
