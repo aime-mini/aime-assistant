@@ -8,11 +8,11 @@
 Nhắn từ điện thoại hay ngay tại bàn, như nhắn cho một người.
 
 ![Bản đầu](https://img.shields.io/badge/t%C3%ACnh%20tr%E1%BA%A1ng-b%E1%BA%A3n%20%C4%91%E1%BA%A7u-b45309)
-![Windows 10 và 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0f766e)
+![Windows, Linux và macOS](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-0f766e)
 ![Tiếng Anh và tiếng Việt](https://img.shields.io/badge/ng%C3%B4n%20ng%E1%BB%AF-English%20%7C%20Ti%E1%BA%BFng%20Vi%E1%BB%87t-0f766e)
 [![Hướng dẫn](https://img.shields.io/badge/h%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn-wiki-0b3f3b)](https://github.com/aime-mini/aime-assistant/wiki)
 
-[**Tải cho Windows**](https://github.com/aime-mini/aime-assistant/releases/latest) · [Hướng dẫn](https://github.com/aime-mini/aime-assistant/wiki) · [Báo lỗi](https://github.com/aime-mini/aime-assistant/issues) · [English](README.md)
+[**Tải về**](https://github.com/aime-mini/aime-assistant/releases/latest) · [Hướng dẫn](https://github.com/aime-mini/aime-assistant/wiki) · [Báo lỗi](https://github.com/aime-mini/aime-assistant/issues) · [English](README.md)
 
 <img src="images/home-busy-vi.png" width="820" alt="Trang chủ: trợ lý xin duyệt trước khi gửi mail">
 
@@ -67,19 +67,26 @@ AI đề xuất từng bước. Luật có sẵn trong app, không phải AI, qu
 
 | Mục | Chi tiết |
 |---|---|
-| Hệ điều hành | Windows 10 hoặc 11, 64 bit |
+| Hệ điều hành | Windows 10 hoặc 11 (64 bit), Linux có màn hình desktop (64 bit), hoặc macOS 14 trở lên |
 | Tài khoản | Telegram. App chỉ bạn cách tạo bot riêng |
 | AI | Claude Code hoặc Codex đã đăng nhập trên máy, hoặc khóa API. Chi phí do nhà cung cấp đó tính; trong app đặt được giới hạn |
 | Tùy chọn | Tailscale (miễn phí), để điều khiển máy từ điện thoại |
 
 ## Cài đặt
 
-1. Tải `aime-assistant-windows-x86_64-setup.exe` ở [bản mới nhất](https://github.com/aime-mini/aime-assistant/releases/latest).
-2. Mở file. Không cần quyền quản trị.
-3. Làm theo các bước trong app: ngôn ngữ, mã PIN, bot, AI, tên trợ lý và mức tự chủ.
+1. Tải file cho máy của bạn ở [bản mới nhất](https://github.com/aime-mini/aime-assistant/releases/latest).
+
+| Máy | File | Cách cài |
+|---|---|---|
+| Windows 10 và 11 | `aime-assistant-windows-x86_64-setup.exe` | Mở file. Không cần quyền quản trị |
+| Debian, Ubuntu | file có đuôi `_amd64.deb` | Mở file, hoặc chạy `sudo apt install ./<file>` |
+| Linux khác | file có đuôi `.AppImage` | Cho phép chạy rồi mở |
+| Mac chip Apple | `aime-assistant-macos-aarch64.dmg` | Mở file, kéo app vào Applications |
+
+2. Mở app và làm theo các bước: ngôn ngữ, mã PIN, bot, AI, tên trợ lý và mức tự chủ.
 
 > [!NOTE]
-> Bản đầu này chưa có chứng thư của Windows nên SmartScreen có thể cảnh báo. Kiểm tra đúng là file tải từ trang này, rồi chọn **More info**, **Run anyway**.
+> Bản đầu này chưa có chứng thư của Microsoft và Apple nên máy có thể cảnh báo. Hãy chắc rằng file tải từ trang này. Trên Windows chọn **More info**, **Run anyway**. Trên Mac vào **System Settings > Privacy & Security**, chọn **Open Anyway**.
 
 Bản mới tự cài lúc máy rảnh. Muốn tự quyết thì tắt trong **Cài đặt**.
 
@@ -110,8 +117,9 @@ Hãy nói kết quả bạn muốn, không cần nói cách làm. Có thêm ví 
 
 | Hệ điều hành | Tình trạng |
 |---|---|
-| Windows 10 và 11 | Bản đầu |
-| Linux, macOS | Chưa phát hành |
+| Windows 10 và 11 | Bản đầu. Vẫn làm việc khi máy khóa màn hình |
+| Linux | Bản đầu. Khi máy khóa màn hình thì chờ |
+| macOS | Bản thử: đã thử cài, bật và gỡ, chưa thử làm việc hằng ngày. Khi máy khóa màn hình thì chờ |
 
 ## Hỗ trợ
 

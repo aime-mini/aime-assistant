@@ -8,11 +8,11 @@
 Write to it from your phone or at your desk, as you would to a person.
 
 ![Early version](https://img.shields.io/badge/status-early%20version-b45309)
-![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0f766e)
+![Windows, Linux and macOS](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-0f766e)
 ![English and Vietnamese](https://img.shields.io/badge/languages-English%20%7C%20Ti%E1%BA%BFng%20Vi%E1%BB%87t-0f766e)
 [![Guide](https://img.shields.io/badge/guide-wiki-0b3f3b)](https://github.com/aime-mini/aime-assistant/wiki)
 
-[**Download for Windows**](https://github.com/aime-mini/aime-assistant/releases/latest) · [Guide](https://github.com/aime-mini/aime-assistant/wiki) · [Report a problem](https://github.com/aime-mini/aime-assistant/issues) · [Tiếng Việt](README.vi.md)
+[**Download**](https://github.com/aime-mini/aime-assistant/releases/latest) · [Guide](https://github.com/aime-mini/aime-assistant/wiki) · [Report a problem](https://github.com/aime-mini/aime-assistant/issues) · [Tiếng Việt](README.vi.md)
 
 <img src="images/home-busy-en.png" width="820" alt="The home page: the assistant asks for approval before it sends an email">
 
@@ -67,19 +67,26 @@ The AI proposes each step. Rules built into the app, not the AI, decide whether 
 
 | What | Details |
 |---|---|
-| System | Windows 10 or 11, 64 bit |
+| System | Windows 10 or 11 (64 bit), a Linux desktop (64 bit), or macOS 14 or newer |
 | Account | Telegram. The app shows you how to make your own bot |
 | AI | Claude Code or Codex signed in on the computer, or an API key. Its costs are charged by that provider; limits can be set in the app |
 | Optional | Tailscale (free), to operate the computer from your phone |
 
 ## Installation
 
-1. Download `aime-assistant-windows-x86_64-setup.exe` from the [latest release](https://github.com/aime-mini/aime-assistant/releases/latest).
-2. Open it. Administrator rights are not needed.
-3. Follow the setup in the app: language, PIN, bot, AI, name and how much it may do by itself.
+1. Download the file for your system from the [latest release](https://github.com/aime-mini/aime-assistant/releases/latest).
+
+| System | File | How to install it |
+|---|---|---|
+| Windows 10 and 11 | `aime-assistant-windows-x86_64-setup.exe` | Open it. Administrator rights are not needed |
+| Debian, Ubuntu | the file ending in `_amd64.deb` | Open it, or run `sudo apt install ./<file>` |
+| Other Linux desktops | the file ending in `.AppImage` | Make it executable and open it |
+| Mac with an Apple chip | `aime-assistant-macos-aarch64.dmg` | Open it and drag the app to Applications |
+
+2. Open the app and follow the setup: language, PIN, bot, AI, name and how much it may do by itself.
 
 > [!NOTE]
-> This early version has no Windows certificate yet, so SmartScreen may warn you. Make sure that the file comes from this page, then choose **More info** and **Run anyway**.
+> This early version has no certificates from Microsoft and Apple yet, so your system may warn you. Make sure that the file comes from this page. On Windows choose **More info** and **Run anyway**. On a Mac open **System Settings > Privacy & Security** and choose **Open Anyway**.
 
 New versions are installed by themselves while the computer is idle. This can be switched off in **Settings**.
 
@@ -110,8 +117,9 @@ This is an early version. Start with the level **Careful** or **Balanced**, and 
 
 | System | Status |
 |---|---|
-| Windows 10 and 11 | Early version |
-| Linux, macOS | Not offered yet |
+| Windows 10 and 11 | Early version. Goes on working while the screen is locked |
+| Linux | Early version. Waits while the screen is locked |
+| macOS | Trial version: installing, starting and removing were tried, everyday work was not. Waits while the screen is locked |
 
 ## Support
 
