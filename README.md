@@ -82,6 +82,7 @@ The AI proposes each step. Rules built into the app, not the AI, decide whether 
 | Debian, Ubuntu | the file ending in `_amd64.deb` | Open it, or run `sudo apt install ./<file>` |
 | Other Linux desktops | the file ending in `.AppImage` | Make it executable and open it |
 | Mac with an Apple chip | `aime-assistant-macos-aarch64.dmg` | Open it and drag the app to Applications |
+| Mac with an Intel chip | `aime-assistant-macos-x86_64.dmg` | Open it and drag the app to Applications |
 
 2. Open the app and follow the setup: language, PIN, bot, AI, name and how much it may do by itself.
 

@@ -82,6 +82,7 @@ AI đề xuất từng bước. Luật có sẵn trong app, không phải AI, qu
 | Debian, Ubuntu | file có đuôi `_amd64.deb` | Mở file, hoặc chạy `sudo apt install ./<file>` |
 | Linux khác | file có đuôi `.AppImage` | Cho phép chạy rồi mở |
 | Mac chip Apple | `aime-assistant-macos-aarch64.dmg` | Mở file, kéo app vào Applications |
+| Mac chip Intel | `aime-assistant-macos-x86_64.dmg` | Mở file, kéo app vào Applications |
 
 2. Mở app và làm theo các bước: ngôn ngữ, mã PIN, bot, AI, tên trợ lý và mức tự chủ.
 
