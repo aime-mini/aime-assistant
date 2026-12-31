@@ -39,7 +39,7 @@ Aime Assistant tự mở app, bấm, gõ, điền trang web và làm việc vớ
 |---|---|
 | **Làm việc trong app của bạn** | Thao tác cửa sổ, trang web và file như một người |
 | **Hỏi trước chuyện quan trọng** | Gửi đi, trả tiền, xóa và những gì khó quay lại đều cần bạn duyệt; có ba mức để chọn |
-| **Làm tiếp khi máy khóa màn hình** | Trên Windows, trợ lý vẫn làm trong app của bạn và tự mở app chưa mở |
+| **Làm tiếp khi máy khóa màn hình** | Trợ lý vẫn làm trong app và trình duyệt của bạn, app nào chưa mở thì tự mở |
 | **Giữ sổ việc cho bạn** | Ghi lại việc và hạn bạn nhắc tới, nhắc bạn, báo cáo mỗi sáng và mỗi chiều |
 | **Hiểu dần cách bạn làm việc** | Nhớ người quen, chỗ để đồ, thói quen; điều gì cũng xem, sửa và xóa được |
 | **Lịch và quy trình** | Làm việc theo giờ hẹn; việc đã lưu thì chạy lại nhanh hơn và gần như không tốn phí AI |
@@ -103,7 +103,7 @@ Hãy nói kết quả bạn muốn, không cần nói cách làm. Có thêm ví 
 
 ## Riêng tư và bảo mật
 
-- **Dữ liệu nằm trên máy bạn.** Aime Mini Studio không có máy chủ nào nhận dữ liệu đó.
+- **Không thu thập dữ liệu, không máy chủ trung gian.** App không thu thập dữ liệu sử dụng, và Aime Mini Studio không có máy chủ nào nhận dữ liệu của bạn. Mọi điều trợ lý biết nằm trên máy bạn; app kết nối thẳng tới Telegram, tới nguồn AI bạn chọn, và tới GitHub để tìm bản mới.
 - **Nội dung màn hình đang làm việc được gửi cho nguồn AI bạn chọn.** App và thư mục không muốn cho xem thì ghi vào **Không được đụng tới**.
 - **Chỉ tài khoản Telegram của bạn** ra lệnh được cho trợ lý.
 - **Mật khẩu** được điền mà AI không nhìn thấy, và tin nhắn chứa mật khẩu được xóa.
@@ -119,8 +119,8 @@ Hãy nói kết quả bạn muốn, không cần nói cách làm. Có thêm ví 
 | Hệ điều hành | Tình trạng |
 |---|---|
 | Windows 10 và 11 | Bản đầu. Vẫn làm việc khi máy khóa màn hình |
-| Linux | Bản đầu. Khi máy khóa màn hình thì chờ |
-| macOS | Bản thử: đã thử cài, bật và gỡ, chưa thử làm việc hằng ngày. Khi máy khóa màn hình thì chờ |
+| Linux | Bản đầu. Vẫn làm việc khi máy khóa màn hình |
+| macOS | Bản thử. Đã thử nhận việc từ Telegram, kể cả khi khóa màn hình, trên máy Mac thuê chạy macOS 15 và 26, nhưng chưa thử trên máy có bật System Integrity Protection như máy của bạn. Chưa thử xem và điều khiển máy Mac từ điện thoại |
 
 ## Hỗ trợ
 

@@ -39,7 +39,7 @@ Aime Assistant opens apps, clicks, types, fills in web pages and works with your
 |---|---|
 | **Works in your apps** | Operates windows, web pages and files the way a person does |
 | **Asks before it matters** | Sending, paying, deleting and anything hard to undo needs your approval, with three levels to choose from |
-| **Goes on while the screen is locked** | On Windows it keeps working in your apps and opens those that are closed |
+| **Goes on while the screen is locked** | It keeps working in your apps and your browser, and opens those that are closed |
 | **Keeps track of your matters** | Notes tasks and deadlines you mention, reminds you, and reports every morning and evening |
 | **Learns how you work** | Remembers people, places and preferences; you can see, correct and remove all of it |
 | **Schedules and workflows** | Runs tasks at set times and repeats saved ones faster and at next to no cost |
@@ -103,7 +103,7 @@ Say what result you want rather than how to get there. More examples are in the 
 
 ## Privacy and security
 
-- **Your data stays on your computer.** Aime Mini Studio runs no server that receives it.
+- **No data collected, no server in between.** The app collects no usage data, and Aime Mini Studio runs no server that receives yours. Everything it knows stays on your computer; it connects directly to Telegram, to the AI you choose, and to GitHub for updates.
 - **What is on the screen it works with is sent to the AI you have chosen.** Exclude apps and folders under **Never to be touched**.
 - **Only your Telegram account** can give it orders.
 - **Passwords** are filled in without the AI seeing them, and the message with the password is removed.
@@ -119,8 +119,8 @@ This is an early version. Start with the level **Careful** or **Balanced**, and 
 | System | Status |
 |---|---|
 | Windows 10 and 11 | Early version. Goes on working while the screen is locked |
-| Linux | Early version. Waits while the screen is locked |
-| macOS | Trial version: installing, starting and removing were tried, everyday work was not. Waits while the screen is locked |
+| Linux | Early version. Goes on working while the screen is locked |
+| macOS | Trial version. Orders from Telegram, also while the screen is locked, were tried on rented Macs with macOS 15 and 26, but not yet on a Mac with System Integrity Protection switched on, as it is on yours. Watching and operating it from your phone was not tried on a Mac yet |
 
 ## Support
 
